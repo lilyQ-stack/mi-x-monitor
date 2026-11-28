@@ -1,9 +1,13 @@
 {
-  "checked_at": "2026-11-28T13:00:31.205389+00:00",
-  "status": "healthy_snapshot",
-  "alerts": [],
-  "verified_items": 30,
-  "source_successes": 2,
+  "checked_at": "2026-11-28T21:44:57.468104+00:00",
+  "status": "warning",
+  "alerts": [
+    "NO_WORKING_SOURCE: no source returned attributable items",
+    "EMPTY_WINDOW: no posts captured; do not conclude no activity",
+    "REPLIES_FEED_DOWN: no successful reply feed"
+  ],
+  "verified_items": 0,
+  "source_successes": 0,
   "age_hours": 0.0,
   "today_saved_count": 0
 }
