@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "account": "wr0789",
+  "status": "no_verified_items",
+  "complete": false,
+  "items": [],
+  "sources": {
+    "nitter.jaydenha.uk/tweets": {
+      "status": "error",
+      "type": "URLError",
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+    },
+    "nitter.jaydenha.uk/with_replies": {
+      "status": "error",
+      "type": "URLError",
+      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+    },
+    "nitter.meowing.monster/tweets": {
+      "status": "error",
+      "type": "URLError",
+      "message": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    "nitter.meowing.monster/with_replies": {
+      "status": "error",
+      "type": "URLError",
+      "message": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  },
+  "retained_previous": 0
+}
