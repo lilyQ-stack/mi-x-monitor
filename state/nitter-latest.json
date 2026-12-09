@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T04:48:19.291136+00:00",
+  "checked_at": "2026-12-09T21:02:47.206021+00:00",
   "account": "wr0789",
   "status": "no_verified_items",
   "complete": false,
@@ -7,12 +7,12 @@
     "nitter.jaydenha.uk/tweets": {
       "status": "error",
       "type": "URLError",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     "nitter.jaydenha.uk/with_replies": {
       "status": "error",
       "type": "URLError",
-      "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     "nitter.meowing.monster/tweets": {
       "status": "error",
