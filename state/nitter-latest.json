@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-10T10:26:15.925226+00:00",
+  "checked_at": "2026-12-11T05:53:41.675999+00:00",
   "account": "wr0789",
   "status": "no_verified_items",
   "complete": false,
   "sources": {
     "nitter.jaydenha.uk/tweets": {
       "status": "error",
-      "type": "URLError",
-      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+      "type": "HTTPError",
+      "message": "HTTP Error 403: Forbidden"
     },
     "nitter.jaydenha.uk/with_replies": {
       "status": "error",
-      "type": "URLError",
-      "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+      "type": "HTTPError",
+      "message": "HTTP Error 403: Forbidden"
     },
     "nitter.meowing.monster/tweets": {
       "status": "error",
